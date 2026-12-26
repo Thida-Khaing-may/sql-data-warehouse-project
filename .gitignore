@@ -1,0 +1,20 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.suo
+*.user
+
+# SQL Server backup and data files
+*.bak
+*.mdf
+*.ldf
+
+# draw.io backup files
+*.drawio.bkp
+*.drawio.dtmp
+
+# Power BI temporary files
+~$*.pbix
+docs/commit_plan.md
