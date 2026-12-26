@@ -33,6 +33,7 @@
        folder where the CSV files are on your computer.
 ===============================================================================
 */
+
 USE DataWarehouse;
 GO
 
@@ -173,3 +174,6 @@ BEGIN
     END CATCH
 END
 GO
+
+-- Run the load (keep this line commented out in the GitHub file):
+-- EXEC bronze.load_bronze;
